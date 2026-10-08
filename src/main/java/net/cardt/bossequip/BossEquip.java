@@ -1,5 +1,8 @@
 package net.cardt.bossequip;
 
+import net.cardt.bossequip.block.EqBlocks;
+import net.cardt.bossequip.item.EqItems;
+import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -18,6 +21,7 @@ import net.neoforged.neoforge.event.server.ServerStartingEvent;
 public class BossEquip {
     // Define mod id in a common place for everything to reference
     public static final String MODID = "bossequip";
+
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
 
@@ -32,6 +36,9 @@ public class BossEquip {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        EqItems.register(modEventBus);
+        EqBlocks.register(modEventBus);
+
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
@@ -45,7 +52,17 @@ public class BossEquip {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
+        if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(EqItems.BATTERY);
+            event.accept(EqItems.HAUNTED_GEM);
+        }
+        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(EqItems.HAUNTED_COMPASS);
+        }
+        if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+            event.accept(EqBlocks.HAUNTED_GEM_ORE);
+            event.accept(EqBlocks.DEEPSLATE_HAUNTED_GEM_ORE);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "v": {
+      "item": "minecraft:recovery_compass"
+    },
+    "x": {
+      "item": "bossequip:haunted_gem"
+    }
+  },
+  "pattern": [
+    "xxx",
+    "xvx",
+    "xxx"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bossequip:haunted_compass"
+  }
+}

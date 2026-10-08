@@ -1,0 +1,24 @@
+{
+  "bossequip.configuration.title": "Example Mod Configs",
+  "bossequip.configuration.section.bossequip.common.toml": "Example Mod Configs",
+  "bossequip.configuration.section.bossequip.common.toml.title": "Example Mod Configs",
+  "bossequip.configuration.items": "Item List",
+  "bossequip.configuration.logDirtBlock": "Log Dirt Block",
+  "bossequip.configuration.magicNumber": "Magic Number",
+  "bossequip.configuration.magicNumberIntroduction": "Magic Number Text",
+
+  "item.bossequip.battery": "Battery",
+  "item.bossequip.haunted_compass": "Haunted Compass",
+  "item.bossequip.haunted_gem": "Haunted Gem",
+  "item.bossequip.test_item": "I don't know what I'm supposed to call this because I'll use it in various different ways in the future",
+
+  "block.bossequip.core_block": "Core Block",
+  "block.bossequip.haunted_gem_ore": "Haunted Gem Ore",
+  "block.bossequip.deepslate_haunted_gem_ore": "Deepslate Haunted Gem Ore",
+
+  "death.attack.eaten": "%1$s got eaten",
+  "death.attack.eaten.player": "%1$s got eaten by %2$s",
+
+  "key.categories.bossequip": "BossEquip",
+  "key.bossequip.toggle_shader": "DEV: Toggle Shader"
+}
